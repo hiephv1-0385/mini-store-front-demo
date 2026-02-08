@@ -1,0 +1,64 @@
+# Root .dockerignore for multi-service builds
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+specs/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env*
+!.env.example
+
+# Dependencies (handled in respective Dockerfiles)
+**/node_modules/
+**/vendor/
+
+# Build artifacts
+**/dist/
+**/build/
+**/out/
+**/.next/
+**/target/
+
+# Test files
+**/*_test.go
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+**/tests/
+**/coverage/
+
+# Database files (will be mounted as volumes)
+**/*.db
+**/*.db-shm
+**/*.db-wal
+
+# Temporary files
+**/tmp/
+**/.cache/

@@ -1,0 +1,38 @@
+version: '3.9'
+
+# Development overrides for docker-compose.yml
+# Usage: docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: development
+    volumes:
+      - ./backend:/app
+      - /app/db
+    environment:
+      - GIN_MODE=debug
+      - LOG_LEVEL=debug
+    command: ["air", "-c", ".air.toml"]
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      target: development
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+      - /app/.next
+    environment:
+      - NODE_ENV=development
+    command: ["npm", "run", "dev"]
+    ports:
+      - "3000:3000"
+
+  api-docs:
+    # No dev changes needed for Swagger UI
+    volumes:
+      - ./specs/001-online-store/contracts:/usr/share/nginx/html/api

@@ -100,6 +100,18 @@
 - **[Entity 1]**: [What it represents, key attributes without implementation]
 - **[Entity 2]**: [What it represents, relationships to other entities]
 
+### Non-Functional Requirements *(mandatory - aligned with constitution)*
+
+Based on the [constitution](.specify/memory/constitution.md), ensure these requirements are addressed:
+
+- **NFR-001 Performance**: Page loads <2s, API responses <200ms (p95), database queries <100ms (p95)
+- **NFR-002 Accessibility**: WCAG 2.1 Level AA compliance (semantic HTML, keyboard navigation, screen reader support, 4.5:1 contrast)
+- **NFR-003 Usability**: User testing planned, error prevention, immediate feedback for actions, <3 clicks for primary tasks
+- **NFR-004 Testing**: 80% minimum code coverage, unit/integration/contract/e2e tests defined
+- **NFR-005 Code Quality**: Linting with zero warnings, documentation for public APIs, peer review required
+- **NFR-006 Responsive Design**: Desktop/tablet/mobile support, touch-friendly UI (mobile)
+- **NFR-007 Error Handling**: User-friendly error messages with recovery suggestions
+
 ## Success Criteria *(mandatory)*
 
 <!--

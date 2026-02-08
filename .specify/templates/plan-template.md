@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Review against all 5 core principles from [constitution.md](../.specify/memory/constitution.md):
+
+- [ ] **Code Quality Excellence**: Linting configured, code review process defined, documentation requirements clear
+- [ ] **Testing Standards**: Test strategy defined (unit/integration/contract/e2e), coverage targets set (≥80%)
+- [ ] **UX Consistency**: Design system compliance verified, accessibility requirements (WCAG 2.1 AA) planned, responsive design considered
+- [ ] **Usability First**: User-centric design approach, error prevention strategy, feedback mechanisms defined
+- [ ] **Performance Requirements**: Performance budgets set (page loads <2s, API <200ms p95), monitoring plan defined
+
+**Violations Requiring Justification**: [List any principle violations and document in Complexity Tracking section]
 
 ## Project Structure
 

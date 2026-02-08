@@ -146,16 +146,34 @@ Examples of foundational tasks (adjust based on your project):
 
 ---
 
-## Phase N: Polish & Cross-Cutting Concerns
+## Phase N: Polish & Cross-Cutting Concerns (Constitution Compliance)
 
-**Purpose**: Improvements that affect multiple user stories
+**Purpose**: Quality gates and improvements that affect multiple user stories - aligned with [constitution](.specify/memory/constitution.md)
 
-- [ ] TXXX [P] Documentation updates in docs/
-- [ ] TXXX Code cleanup and refactoring
-- [ ] TXXX Performance optimization across all stories
-- [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
-- [ ] TXXX Security hardening
+### Code Quality & Testing
+- [ ] TXXX Verify linting passes with zero warnings (Principle I)
+- [ ] TXXX Verify test coverage ≥80% for all features (Principle II)
+- [ ] TXXX [P] Add additional unit tests if coverage below threshold
+- [ ] TXXX [P] Code review checklist completion (Principle I)
+- [ ] TXXX Documentation updates for all public APIs
+
+### Performance Requirements (Principle V)
+- [ ] TXXX Performance benchmarking: page loads <2s, API <200ms p95
+- [ ] TXXX Code splitting and lazy loading verification
+- [ ] TXXX Bundle size audit: JS <200KB, CSS <50KB (gzipped)
+- [ ] TXXX Performance monitoring integration (RUM/synthetic)
+
+### UX Consistency & Usability (Principles III & IV)
+- [ ] TXXX [P] Design system compliance audit
+- [ ] TXXX [P] Accessibility audit - WCAG 2.1 Level AA compliance
+- [ ] TXXX Responsive design verification (desktop/tablet/mobile)
+- [ ] TXXX Error message review for user-friendliness
+- [ ] TXXX Loading states and feedback mechanisms validation
+
+### Security & General
+- [ ] TXXX Security hardening and vulnerability scan
 - [ ] TXXX Run quickstart.md validation
+- [ ] TXXX Code cleanup and refactoring
 
 ---
 

@@ -1,0 +1,50 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Tests
+*_test.go
+tests/
+coverage.out
+coverage.html
+
+# Development
+.env
+.env.local
+.env.*.local
+.air.toml
+tmp/
+
+# Database (will be mounted as volume)
+db/*.db
+db/*.db-shm
+db/*.db-wal
+
+# Build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
